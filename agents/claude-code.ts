@@ -522,4 +522,41 @@ Great for pitch decks, status reports, and training material.`,
     },
     createdAt: "2026-05-30",
   },
+  {
+    id: "xmacna-funcionario-digital-designer",
+    name: "Funcionario Digital Designer",
+    description:
+      "Designs supervised Funcionarios Digitais com IA briefs, handoff rules, CRM data capture, and operating playbooks.",
+    fullDescription: `A Claude Code agent for designing practical Funcionarios Digitais com IA for business workflows.
+
+It helps teams turn a real process into an implementation brief with:
+- Clear agent role and scope
+- Conversation and workflow outline
+- CRM or system fields to capture
+- Human handoff rules
+- Safety guardrails
+- Test scenarios and launch checklist
+
+This is useful when a business wants an agente de IA for sales, support, WhatsApp intake, CRM hygiene, follow-up, or process automation, but needs a concrete spec before implementation.`,
+    tool: "claude-code",
+    type: "agent",
+    category: "productivity",
+    tags: ["IA", "Automation", "CRM", "Playbooks"],
+    author: {
+      name: "XMACNA",
+      url: "https://xmacna.ai",
+      github: "https://github.com/xmacna/funcionario-digital-agentget",
+    },
+    installation: {
+      type: "manual",
+      instructions:
+        "1. Create the Claude Code agents folder:\n   mkdir -p ~/.claude/agents\n2. Install the agent:\n   curl -fsSL https://raw.githubusercontent.com/xmacna/funcionario-digital-agentget/main/.claude/agents/funcionario-digital-designer.md > ~/.claude/agents/funcionario-digital-designer.md\n3. Invoke in Claude Code with: @funcionario-digital-designer\n\nGitHub: https://github.com/xmacna/funcionario-digital-agentget",
+    },
+    links: {
+      github: "https://github.com/xmacna/funcionario-digital-agentget",
+      website: "https://xmacna.ai/funcionarios-digitais",
+    },
+    license: "MIT",
+    createdAt: "2026-06-02",
+  },
 ];
