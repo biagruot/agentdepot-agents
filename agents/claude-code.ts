@@ -2,6 +2,56 @@ import { Agent } from "../types/agent";
 
 export const claudeCodeAgents: Agent[] = [
   {
+    id: "linkedin-skills",
+    name: "linkedin-skills",
+    description: "General-purpose LinkedIn automation for AI agents.",
+    fullDescription: `LinkedIn Skill gives AI agents natural-language access to LinkedIn automation through Linked API. It supports profile and company research, people and company search, messaging, connection requests and management, post creation, reactions, comments, stats, Sales Navigator actions, and custom workflows. It works with Claude Code, Codex, Cursor, and Windsurf and uses dedicated cloud browsers through Linked API.`,
+    tool: "claude-code",
+    type: "skill",
+    category: "productivity",
+    tags: ["LinkedIn", "Automation", "Skill", "Claude Code"],
+    author: {
+      name: "Linked API",
+      github: "https://github.com/Linked-API/linkedin-skills",
+    },
+    installation: {
+      type: "manual",
+      instructions:
+        "Install from the published guide: https://linkedapi.io/skills/linkedin/install.md",
+    },
+    links: {
+      github: "https://github.com/Linked-API/linkedin-skills/tree/main/linkedin",
+      website: "https://linkedapi.io/skills/linkedin-skill",
+    },
+    license: "MIT",
+    createdAt: "2026-06-25",
+  },
+  {
+    id: "linkedin-growth",
+    name: "linkedin-growth",
+    description: "Managed LinkedIn network-growth pipeline for qualified leads.",
+    fullDescription: `LinkedIn Growth is an agent skill for hands-off, controlled LinkedIn network growth. The user defines a LinkedIn or Sales Navigator search plus an ideal-lead profile; the skill imports candidates, qualifies every lead with recorded reasoning, stores the pipeline locally, assigns leads across one or more accounts, sends connection invites during active hours, tracks acceptances, and withdraws unanswered requests. It is built for steady qualified growth rather than one-off blasting.`,
+    tool: "claude-code",
+    type: "skill",
+    category: "productivity",
+    tags: ["LinkedIn", "Growth", "Leads", "Automation"],
+    author: {
+      name: "Linked API",
+      github: "https://github.com/Linked-API/linkedin-skills",
+    },
+    installation: {
+      type: "manual",
+      instructions:
+        "Install from the published guide: https://linkedapi.io/skills/linkedin-growth/install.md",
+    },
+    links: {
+      github: "https://github.com/Linked-API/linkedin-skills/tree/main/linkedin-growth",
+      website: "https://linkedapi.io/skills/linkedin-growth-skill",
+    },
+    license: "MIT",
+    createdAt: "2026-06-25",
+  },
+  {
     id: "architect-agent",
     name: "Software Architect Agent",
     description:
