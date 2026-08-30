@@ -337,4 +337,31 @@ export const mcpAgents: Agent[] = [
     },
     createdAt: "2026-05-29",
   },
+  {
+    id: "sandbase-harness",
+    name: "SandBase Harness",
+    description:
+      "Self-hosted agent runtime with a sandboxed MCP bridge, persistent sessions, tool policies, and audit-friendly execution.",
+    fullDescription:
+      "SandBase Harness is an open-source runtime for building and operating agent sessions locally. It includes a stdio MCP bridge, sandboxed tool execution, credential and permission policies, persistent sessions, session replay, and a web console. The project is Apache-2.0 licensed and supports connecting agent clients to MCP toolsets and external model providers.",
+    tool: "mcp",
+    type: "plugin",
+    category: "coding",
+    tags: ["MCP", "Agent Runtime", "Sandbox", "Self-Hosted", "Sessions"],
+    author: {
+      name: "SandBase AI",
+      github: "https://github.com/sandbaseai",
+    },
+    installation: {
+      type: "other",
+      instructions:
+        "git clone https://github.com/sandbaseai/sandbase-harness.git && cd sandbase-harness && npm ci && npm run build && node dist/mcp/index.js",
+    },
+    links: {
+      github: "https://github.com/sandbaseai/sandbase-harness",
+      website: "https://github.com/sandbaseai/sandbase-harness/blob/main/docs/showcase.md",
+    },
+    license: "Apache-2.0",
+    createdAt: "2026-08-30",
+  },
 ];
